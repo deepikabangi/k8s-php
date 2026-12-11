@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: dbcont
-          image: deepikabangi/phpapp:dbimage
+          image: deepikabangi/phpappli:dbimage
 
           ports:
             - containerPort: 3306
